@@ -19,8 +19,8 @@ Aplicativo de lista de tarefas desenvolvido durante as aulas do curso Técnico e
 ## 🚀 Como executar
 
 ```bash
-git clone https://github.com/BrunaMiyamoto/[nome-do-repo].git
-cd [nome-do-repo]
+git clone https://github.com/BrunaMiyamoto/app_listatarefas.git
+cd app_listatarefas
 flutter pub get
 flutter run
 ```
